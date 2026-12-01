@@ -1,8 +1,8 @@
 ## Oii 👋
-🌱 Estudando machine learning 🤖 . . .
-📫 Como entrar em contato comigo: 
-  Email: anamaya.oliveira@icen.ufpa.br
-  LinkedIn: [https://www.linkedin.com/in/anamaya-oliveira/]
+- 🌱 Estudando machine learning 🤖 . . .
+- 📫 Como entrar em contato comigo: 
+  - Email: anamaya.oliveira@icen.ufpa.br
+  - LinkedIn: [https://www.linkedin.com/in/anamaya-oliveira/]
 
   
 <!--
